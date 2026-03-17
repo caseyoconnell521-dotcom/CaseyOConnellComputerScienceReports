@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <title>Reports everything</title>
+    <style>
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #b3c6d5; /* Light Pastel Grey */
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: rgba(255, 255, 255, 0.92);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        h1 { color: #1e3a2a; border-bottom: 2px solid #779482; padding-bottom: 10px; }
+        h2 { color: #2d5a42; margin-top: 25px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        a { color: #1e3a2a; font-weight: bold; }
+        .highlight { font-weight: bold; color: #2d5a42; }
+
+.nav-wrapper {
+    margin-bottom: 30px;
+}
+
+/* The Dropdown Container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+
+.dropbtn {
+    background-color: #1e3a2a; /* Deep green from your theme */
+    color: white;
+    padding: 14px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.bars {
+    font-size: 20px;
+}
+
+/* The Dropdown Menu (HIDDEN) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 220px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 8px;
+    margin-top: 5px;
+    overflow: hidden; /* Clips corners of links to match radius */
+}
+
+/* Links inside the dropdown style */
+.dropdown-content a {
+    color: #2c3e50 !important; /* Dark blue-grey text */
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-weight: normal;
+    border-bottom: 1px solid #f1f1f1;
+    transition: background-color 0.2s;
+}
+
+/* Hover effect */
+.dropdown-content a:hover {
+    background-color: #fde4ac; /* Sandy orange highlight */
+}
+
+.dropdown:hover .dropdown-content {
+    display: block; /* Shows the menu on hover */
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #2d5a42; /* Slightly lighter green on hover */
+}
+/*Dropdown Menu Style*/
+.nav-container { margin-bottom: 20px; }
+.dropdown { position: relative; display: inline-block; z-index: 1000; }
+.dropbtn {
+    background-color: #1e3a2a; /* Deep Green */
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 220px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.dropdown-content a {
+    color: #2c3e50 !important;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+.dropdown-content a:hover { background-color: #fde4ac; } /* Sandy Orange */
+.dropdown:hover .dropdown-content { display: block; }
+
+/* --- Back to Top Styles --- */
+#backToTop {
+    display: none; /* Important: Starts hidden */
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+    background-color: #1e3a2a;
+    color: white;
+    border: 2px solid white;
+    padding: 15px;
+    border-radius: 50%; /* Round button */
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+    </style>
+</head>
+<body>
+
+
+
+<div id="Mainpage" class="page active">
+    <div class="container">
+        <div class="nav-container">
+            <div class="dropdown">
+  <button class="dropbtn">&#9776; Project Menu</button>
+        <div class="dropdown-content">
+                           <a href="#" onclick="showPage('meetingTheBrief')">Meeting the Brief</a>
+                     	
+                    <a href="#" onclick="showPage('Investigation')">Investigation</a>
+                    <a href="#" onclick="showPage('PlanDesign')">Plan & Design</a>
+                    <a href="#" onclick="showPage('Create')">Create</a>
+                    <a href="#" onclick="showPage('Evaluation')">Evaluation</a>
+                  
+                </div>
+            </div>
+        </div>
+        <h1>Reports</h1>
+  
+
+        <p>Welcome to my home page! Use the menu to view reports.</p>
+    </div>
+</div>
+
+<div id="meetingTheBrief" class="page" style="display: none;">
+    <div class="container">
+        <div class="nav-container">
+<div class="content-bubble">
+            <div class="dropdown">
+  <button class="dropbtn">&#9776; Project Menu</button>
+        <div class="dropdown-content">
+                           <a href="#" onclick="showPage('meetingTheBrief')">Meeting the Brief</a>
+                     	
+                    <a href="#" onclick="showPage('Investigation')">Investigation</a>
+                    <a href="#" onclick="showPage('PlanDesign')">Plan & Design</a>
+                    <a href="#" onclick="showPage('Create')">Create</a>
+                    <a href="#" onclick="showPage('Evaluation')">Evaluation</a>
+                    <a href="#" onclick="showPage('Mainpage')">Back to main page</a>        </div>
+    </div>
+</div>
+</div>
+
+
+
+<h1> Meeting the brief</h1>
+
+
+
+<p/>
+<p>
+<span class="highlight"> BR1: </span>
+My embedded system uses at least one digital input and at least one
+analogue input. It uses a soil moisture sensor and my code reads the moisture level/readings.
+</p>
+<p/>
+<p/>
+<span class="highlight"> BR2: </span>
+My embedded system collects and stores environmental data that relates to my
+chosen theme. My model stores my data like the moisture readings in variables. The stored data is used as part of my model in the advanced
+requirements. 
+<p/>
+<p/>
+<span class="highlight"> BR3: </span>
+I configured my embedded system to simulate a real-world process related to my theme,
+flood prevention, and how my microbit records moisture readings and wind readings to help with flood prevention. 
+I ran tests to make sure each variable works correctly and that different moisture readings, cause my microbit to act how i've coded. You can see this below in my video where the micrbobit has a smiling icon whilst dry, and an "x" icon along with an alarm sounding whilst being fully submerged.
+<p/>
+<p/>
+<span class="highlight"> AR1: </span>
+Using Python, I developed a computer model of my chosen disaster risk, flooding. 
+My model uses data collected from my embedded system and it is combined with open-source data and simulated data. 
+
+<p/>
+<p/>
+<span class="highlight"> AR2: </span>
+I explored how my flood disaster risk model behaves under different conditions by creating
+and testing several “what-if” scenario simulations. Each scenario involves changing one
+or more key variables and observing the resulting changes in system behaviour or
+predicted risk.
+<p/>
+For example: When my microbits moisture sensor reads specific values, it reads submerged,soaked,wet or average depending on the moisure sensors reading.
+
+<p/>
+<p/>
+<span class="highlight"> AR3: </span>
+I extended my system to include a feedback mechanism that enables it to adapt
+automatically to changing conditions, for example: My microbit triggers an alert when my microbits moisture sensors are fully submerged, indicating flood risk is high, due to my microbit intended to be placed on the rivers bank,is submerged in water.
+<p/>
+<p/>
+<p>
+<span class="highlight">Here is a video displaying my project and microbit in action!
+</span>
+</p>
+<iframe src="https://drive.google.com/file/d/1U_9y2Riw64tbbIGqVZsCQbC5u26qoz6F/preview" width="640" height="480"></iframe>
+</div>
+</div>
+
+
+
+
+
+<div id="Investigation" class="page" style="display: none;">
+    <div class="container">
+        
+        <div class="nav-container">
+            <div class="dropdown">
+                <button class="dropbtn">☰ Project Menu</button>
+                <div class="dropdown-content">
+                    
+                   <a href="#" onclick="showPage('meetingTheBrief')">Meeting the Brief</a>
+                     	
+                    <a href="#" onclick="showPage('Investigation')">Investigation</a>
+                    <a href="#" onclick="showPage('PlanDesign')">Plan & Design</a>
+                    <a href="#" onclick="showPage('Create')">Create</a>
+                    <a href="#" onclick="showPage('Evaluation')">Evaluation</a>
+                    <a href="#" onclick="showPage('Mainpage')">Back to main page</a> 
+
+                </div>
+            </div>
+        </div>
+ <h1>Project Investigation: Flood Detection & Prevention</h1>
+
+    <div class="section">
+        <h2>References & Existing Solutions</h2>
+        <p>This project is inspired by the <span class="highlight">Wireless Flood Detection Service</span> by Tower Security. Similar to their system, my device alerts monitoring stations or locals, allowing for immediate preventative procedures.</p>
+        <ul>
+            <li><a href="https://towersecurity.ie/product/flood-detection-device/">Tower Security Product</a></li>
+            <li><a href="https://waterlevel.ie/0000022006/0001/week/">WaterLevel.ie Data</a></li>
+            <li><a href="https://www.met.ie/">Met Éireann</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>The Concept</h2>
+        <p>Using a <strong>micro:bit</strong>, this device detects high-velocity water flow and rising soil moisture. It is specifically designed for high-risk areas like the Glenflesk-Barraduff road and forestry environments, where flooding frequently damages vegetation, wildlife, and property.</p>
+        <p>By providing earlier warnings, it helps residents secure flood insurance and can trigger automated responses, such as water suction devices, to slow the flow.</p>
+    </div>
+
+    <div class="section">
+        <h2>Technical Specifications</h2>
+        <ul>
+            <li><span class="highlight">Accelerometer:</span> Detects if the device is knocked over by river currents, indicating the bank has been breached.</li>
+            <li><span class="highlight">Soil Moisture Detector:</span> Monitors saturation levels to predict imminent flooding.</li>
+            <li><span class="highlight">Model:</span> A rule-based (threshold) algorithm that updates continuously, displaying visual status icons based on water levels.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Potential End Users</h2>
+        <p>The system serves a diverse group of stakeholders:</p>
+        <ul>
+            <li><strong>Locals & Farmers:</strong> To protect homes, livestock, and land.</li>
+            <li><strong>Authorities & Map Services:</strong> To provide real-time safety updates for residents and tourists.</li>
+            <li><strong>Fishers:</strong> To monitor river conditions and safety.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Relevance</h2>
+        <p>This project provides peace of mind through early warnings and helps identify common environmental themes that precede floods, leading to better long-term community preparedness.</p>
+    </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="PlanDesign" class="page" style="display: none;">    <div class="container">
+        
+        <div class="nav-container">
+            <div class="dropdown">
+                <button class="dropbtn">☰ Project Menu</button>
+                <div class="dropdown-content">
+                    
+                    <a href="#" onclick="showPage('meetingTheBrief')">Meeting the Brief</a>
+                     	
+                    <a href="#" onclick="showPage('Investigation')">Investigation</a>
+                    <a href="#" onclick="showPage('PlanDesign')">Plan & Design</a>
+                    <a href="#" onclick="showPage('Create')">Create</a>
+                    <a href="#" onclick="showPage('Evaluation')">Evaluation</a>
+                    <a href="#" onclick="showPage('Mainpage')">Back to main page</a> 
+                </div>
+            </div>
+        </div>
+ <h1>Plan & Design</h1>
+<h2>Project time-table</h2>
+<p>
+
+<iframe src="https://drive.google.com/file/d/1K6uFOLEe8DE6c8740BYjGEEPuUg4SfWN/preview" width="640" height="480"></iframe>
+
+   <h2>Development Approach</h2>
+
+ I will be utilizing an <span class="highlight">Iterative Approach</span>. As a core element of Agile methodology, this strategy is ideal for the modeling and coding phases of my Micro:bit project. This allows for constant refinement; I can revisit previous stages to make adjustments, troubleshoot technical issues, or integrate new ideas as the project evolves.
+</p>
+ 
+    <h2>Technology Stack</h2>
+<p>
+
+I am using a specific micro bit with a <span class="highlight">soil moister sensor</span> embedded in its system. I will be using makecode.microbit.org, a website I will be using to code my micro bit. I will use this micro bit to <span class="highlight">detect risks of flooding</span>  in areas where river floods are common, like Glenflesk Co. Kerry. I will also use, python, microbits make code website, Microsoft excel, and notepad for my html. 
+
+I could use another form of technology but my school only has microbits, and fortunately this doesn't pose an issue for our class as they are very capable to be adjusted and can be used in many ways. 
+</p>
+   <h2>Objective</h2>
+<p>
+
+        The objective is to deploy this technology to detect flood risks in vulnerable areas, such as <span class="highlight">Glenflesk, Co. Kerry</span>. While other technologies exist, the Micro:bit is a highly capable and versatile tool provided by my school that is perfectly suited for this environmental monitoring task.
+</p>
+<h2>System architecture flowchart</h2>
+ <iframe src="https://drive.google.com/file/d/1lVeaAf77fedgughWtU8exa7RbgffD02K/preview" width="640" height="480"></iframe>
+</div>
+</div>
+
+
+
+
+
+
+
+<div id="Create" class="page" style="display: none;">
+    <div class="container">
+        
+        <div class="nav-container">
+            <div class="dropdown">
+                <button class="dropbtn">☰ Project Menu</button>
+                <div class="dropdown-content">
+                    
+                    <a href="#" onclick="showPage('meetingTheBrief')">Meeting the Brief</a>
+                     	
+                    <a href="#" onclick="showPage('Investigation')">Investigation</a>
+                    <a href="#" onclick="showPage('PlanDesign')">Plan & Design</a>
+                    <a href="#" onclick="showPage('Create')">Create</a>
+                    <a href="#" onclick="showPage('Evaluation')">Evaluation</a>
+                    <a href="#" onclick="showPage('Mainpage')">Back to main page</a> 
+
+                </div>
+            </div>
+        </div>
+<h1> Create</h1>
+ 
+<h2>Key milestones</h2>
+<p>
+I had many milestones during the construction, but my favorite in particular is when I successfully managed to have the real time of the values I recorded added into my final results when using python. 
+
+   <h2>Testing that took place</h2>
+
+ During my project coding I had to do many tests, like making sure the time printed and exported into my csv was correct, and that my parts on python where labeled correctly. I had to make sure the wind sensing command worked efficiently and that the acceleration of wind was calculated correctly. 
+</p>
+ 
+    <h2>Problems I encountered and how I overcame them</h2>
+<p>
+
+During my crafting of my code, I faced difficulty trying to figure out how to have my time appear in results. I spent a long time trying to make this part of my code possible in the micro bit make code website but I failed, I then succeeded in doing so using python thanks to help from videos online. 
+</p>
+   <h2>Describing the algorithm</h2>
+<p>
+The programmed system operates as a Real-Time Environmental Observation tool, primarily focused on the soil moisture levels and wind force. The algorithm is built upon a Concurrent Loop Architecture, allowing the device to process sensor data, manage safety states, and handle data telemetry simultaneously without blocking critical alert functions. 
+</p>
+<p/>
+<span class="highlight">The algorithm is divided into three functional layers that operate in parallel: </span>
+<p/>
+The Interpretation Layer: This layer reads raw analog data from Pin P1 (soil moisture sensor). It  converts the 10-bit signal (0–1023) into a worded value to categorize the environment into "HIGH," "NORMAL," or "LOW" moisture statuses, and providing immediate visual feedback via the LED panel. 
+<p/>
+
+The Safety & Critical Alert Layer: Operating independently for maximum reliability, this layer monitors for "Submerged" conditions. It uses a Conditional Logic to trigger an audible frequency alarm (the "Warning" state) when moisture levels exceed a critical threshold (825). This layer manages the state of the WARNING Boolean flag, ensuring that safety protocols are strictly enforced, by playing the alarm sound. 
+<p/>
+
+The Telemetry Layer: This is the communication backbone of the system. It uses a Cyclic Executive approach, gathering the current state of all variables—including calculated moisture words, raw sensor values, wind status, and warning flags—and concatenating them into a standardized data string. This string is dispatched via Universal Serial Bus (USB) at 500ms intervals for external logging and analysis. 
+<p/>
+<p/>
+
+<span class="highlight">1. Sensor Integration and Proxy Logic </span>
+ 
+<p/>
+
+The system demonstrates a clever use of hardware abstraction. While the system uses a standard accelerometer, the algorithm interprets the "Shake" gesture as a binary state for Wind Detection. This allows the system to differentiate between static moisture and dynamic weather events, adding a second dimension to the environmental profile. 
+<p/>
+<p/>
+<span class="highlight">2. User Interaction Model  </span>
+
+<p/>
+<p>
+
+Beyond autonomous monitoring, the algorithm includes an Interrupt-Driven Event Handler. When a user triggers "Button B," the system temporarily prioritizes the display of the BR3_SIM_RESULT. This allows a human operator to "poll" the system for a specific status summary (e.g., "Soaked" or "Average") without interrupting the background data logging or the emergency alarm logic.
+</p>
+</div>
+</div>
+
+
+
+
+<div id="Evaluation" class="page" style="display: none;">
+    <div class="container">
+        
+        <div class="nav-container">
+            <div class="dropdown">
+                <button class="dropbtn">☰ Project Menu</button>
+                <div class="dropdown-content">
+                    
+                    <a href="#" onclick="showPage('meetingTheBrief')">Meeting the Brief</a>
+                     	
+                    <a href="#" onclick="showPage('Investigation')">Investigation</a>
+                    <a href="#" onclick="showPage('PlanDesign')">Plan & Design</a>
+                    <a href="#" onclick="showPage('Create')">Create</a>
+                    <a href="#" onclick="showPage('Evaluation')">Evaluation</a>
+                    <a href="#" onclick="showPage('Mainpage')">Back to main page</a> 
+                </div>
+            </div>
+        </div>
+<h1>Evaluation</h1>
+<p>
+In my evaluation i am happy with my project. The only way I would further this is to set up a system of sorts that shares my collected data to specific phones or computers so this could feel more real life, and benefit end users fully and efficiently. So my project could be used for its actual purpose and not just my project. I would like to expand on this and make it a useful tool for flood prevention. 
+<p/>
+
+If i were to change anything it would be to use more external sensors but due to a lack of these in my school, i am happy with the result of my work. 
+</p>
+
+</div>
+</div>
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  function showPage(pageId) {
+    // 1. Find all sections with the class 'page'
+    var pages = document.getElementsByClassName('page');
+    
+    // 2. Hide every single one of them
+    for (var i = 0; i < pages.length; i++) {
+      pages[i].style.display = 'none';
+    }
+    
+    // 3. Show only the one that matches the ID you clicked
+    document.getElementById(pageId).style.display = 'block';
+    
+    // Optional: If your menu closes after clicking, add that code here
+  }
+</script>
+</body>
+</html>
